@@ -2,6 +2,7 @@ const express = require('express');
 const router = express.Router();
 const pool = require('../server/db');
 
+
 // Mark a booked seat as NO_SHOW and deduct 15 trust points from rider
 router.post('/seats/:seatId/noshow', async (req, res) => {
   try {
